@@ -1,6 +1,8 @@
 # Alainn — Luxury Boutique
 
-> *Irish for Beautiful* — A fully-featured luxury e-commerce boutique built with React.
+> A fully-featured luxury e-commerce boutique built with React.
+
+🔗 **[Live Demo → alainn.vercel.app](https://alainnboutique.vercel.app/)**
 
 ![Alainn Screenshot](https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1200&q=80)
 
