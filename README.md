@@ -2,7 +2,7 @@
 
 > A fully-featured luxury e-commerce boutique built with React.
 
-🔗 **[Live Demo → alainn.vercel.app](https://alainnboutique.vercel.app/)**
+🔗 **[Live Demo → alainn.vercel.app](https://alainnb.vercel.app/)**
 
 ![Alainn Screenshot](https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1200&q=80)
 
