@@ -27,7 +27,7 @@ export default function Navbar({ onCartOpen }) {
 
         <Link to="/" className="navbar-logo">
           <span className="logo-text">Alainn</span>
-          <span className="logo-tagline">— Irish for Beautiful</span>
+  
         </Link>
 
         <div className="navbar-actions">

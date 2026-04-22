@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="footer-inner">
         <div className="footer-brand">
           <h2 className="footer-logo">Alainn</h2>
-          <p className="footer-tagline">Irish for Beautiful</p>
+          <p className="footer-tagline">Est. 2024</p>
           <p className="footer-desc">
             A curated edit of the world's most considered clothing.
             Each piece chosen for longevity, craft, and quiet beauty.
@@ -17,10 +17,20 @@ export default function Footer() {
         <div className="footer-links">
           <div className="footer-col">
             <h4 className="col-title">Shop</h4>
-            <Link to="/shop" className="footer-link">New Arrivals</Link>
             <Link to="/shop?cat=Dresses" className="footer-link">Dresses</Link>
+            <Link to="/shop?cat=Tops" className="footer-link">Tops</Link>
+            <Link to="/shop?cat=Knitwear" className="footer-link">Knitwear</Link>
             <Link to="/shop?cat=Outerwear" className="footer-link">Outerwear</Link>
-            <Link to="/shop?cat=Accessories" className="footer-link">Accessories</Link>
+            <Link to="/shop?cat=Denim" className="footer-link">Denim</Link>
+            <Link to="/shop?cat=Swimwear" className="footer-link">Swimwear</Link>
+          </div>
+          <div className="footer-col">
+            <h4 className="col-title">Accessories</h4>
+            <Link to="/shop?cat=Shoes" className="footer-link">Shoes</Link>
+            <Link to="/shop?cat=Bags" className="footer-link">Bags</Link>
+            <Link to="/shop?cat=Jewellery" className="footer-link">Jewellery</Link>
+            <Link to="/shop?cat=Accessories" className="footer-link">Scarves & Hats</Link>
+            <Link to="/shop?cat=Loungewear" className="footer-link">Loungewear</Link>
           </div>
           <div className="footer-col">
             <h4 className="col-title">Help</h4>

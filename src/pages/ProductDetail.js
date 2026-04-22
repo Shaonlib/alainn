@@ -79,6 +79,17 @@ export default function ProductDetail() {
           <h1 className="detail-name">{product.name}</h1>
           <p className="detail-price">€{product.price}</p>
 
+          {product.colors && (
+            <div className="color-section">
+              <span className="color-label">Colour: <em>{product.colors[0]}</em></span>
+              <div className="color-list">
+                {product.colors.map((c, i) => (
+                  <span key={i} className="color-chip">{c}</span>
+                ))}
+              </div>
+            </div>
+          )}
+
           <p className="detail-desc">{product.description}</p>
 
           {/* Size selector */}

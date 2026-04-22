@@ -329,3 +329,35 @@ details[open] .accordion-summary::after {
   .main-image { order: 1; }
   .thumb { width: 64px; height: 78px; }
 }
+
+/* Color section */
+.color-section {
+  margin-bottom: 1.5rem;
+}
+.color-label {
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #888;
+  display: block;
+  margin-bottom: 0.6rem;
+}
+.color-label em {
+  font-style: normal;
+  color: var(--ink);
+}
+.color-list {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.color-chip {
+  padding: 0.35rem 0.9rem;
+  border: 1px solid var(--mist);
+  border-radius: 20px;
+  font-size: 0.68rem;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  white-space: nowrap;
+}

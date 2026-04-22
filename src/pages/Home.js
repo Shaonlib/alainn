@@ -114,11 +114,36 @@ export default function Home() {
           <h2 className="section-title">New Arrivals</h2>
         </div>
         <div className="new-grid">
-          {products.filter(p => p.badge === 'New Arrival').map(p => (
+          {products.filter(p => p.badge === 'New Arrival').slice(0, 4).map(p => (
             <ProductCard key={p.id} product={p} />
           ))}
-          {products.filter(p => !p.badge).slice(0, 2).map(p => (
-            <ProductCard key={p.id} product={p} />
+        </div>
+      </section>
+
+      {/* Category tiles */}
+      <section className="category-tiles-section">
+        <div className="section-header centered">
+          <p className="section-eyebrow">Browse by Category</p>
+          <h2 className="section-title">Shop the Collection</h2>
+        </div>
+        <div className="category-tiles">
+          {[
+            { label: "Dresses", img: "https://images.unsplash.com/photo-1572804013427-4d7ca7268217?w=600&q=80", cat: "Dresses" },
+            { label: "Tops", img: "https://images.unsplash.com/photo-1564584217132-2271feaeb3c5?w=600&q=80", cat: "Tops" },
+            { label: "Skirts", img: "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=600&q=80", cat: "Skirts" },
+            { label: "Knitwear", img: "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600&q=80", cat: "Knitwear" },
+            { label: "Outerwear", img: "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&q=80", cat: "Outerwear" },
+            { label: "Shoes", img: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600&q=80", cat: "Shoes" },
+            { label: "Bags", img: "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80", cat: "Bags" },
+            { label: "Jewellery", img: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600&q=80", cat: "Jewellery" },
+          ].map(({ label, img, cat }) => (
+            <Link to={`/shop?cat=${cat}`} className="category-tile" key={cat}>
+              <div className="tile-img">
+                <img src={img} alt={label} />
+                <div className="tile-overlay" />
+              </div>
+              <span className="tile-label">{label}</span>
+            </Link>
           ))}
         </div>
       </section>

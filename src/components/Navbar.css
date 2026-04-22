@@ -48,15 +48,6 @@
   line-height: 1;
 }
 
-.logo-tagline {
-  font-family: var(--font-body);
-  font-size: 0.58rem;
-  font-weight: 300;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  opacity: 0.6;
-}
-
 .desktop-nav {
   display: flex;
   gap: 2.5rem;
